@@ -1,6 +1,6 @@
-![Aditya Narayan • ML evaluation and quantum computing • ShiftLab replay of 1,008,259 predictions](./shiftlab.svg)
+![Aditya Narayan • Machine learning evaluation and quantum computing • ShiftLab replay of 1,008,259 predictions](./shiftlab.svg)
 
-I'm a final-year **B.Tech Computer Science student at IIIT Bhopal**. I build tools to answer two questions. Can we trust an accuracy score when labels arrive late? And does a quantum model still win when the classical baseline gets the same attention?
+I work on **machine learning** and **quantum computing** as a final-year B.Tech Computer Science student at IIIT Bhopal. I build tools to evaluate models when labels arrive late and to compare quantum classifiers with carefully tuned classical baselines.
 
 **Seeking a research internship from January 2027** · Remote or in India · [Email](mailto:aditya454760@gmail.com) · [LinkedIn](https://linkedin.com/in/aditya-narayan-910a5a292)
 
