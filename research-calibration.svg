@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="278" viewBox="0 0 1080 278" fill="#f5f8ff" font-family="Arial,sans-serif" font-size="23">
+<title>Simulated false-alarm rates before and after accounting for photon-count variation</title>
+<style>@keyframes reveal{from{transform:scaleX(0)}to{transform:scaleX(1)}}.bar{transform-origin:260px 0;animation:reveal 1.8s ease-out both}@media(prefers-reduced-motion:reduce){.bar{animation:none}}</style>
+<rect width="1080" height="278" rx="20" fill="#0b1127"/>
+<text x="36" y="46" font-weight="bold" font-size="28">False-alarm rate</text><text x="1040" y="45" text-anchor="end" fill="#b5c4e1">Decoy-state QKD · Simulation</text>
+<path stroke="#36415d" d="M260 78V216 M620 78V216 M800 78V216 M980 78V216"/>
+<text x="36" y="121">Before adjustment</text><text x="36" y="191">After adjustment</text>
+<rect class="bar" x="260" y="98" width="594" height="30" rx="5" fill="#c19afa"/>
+<g class="bar"><rect x="260" y="168" width="234" height="30" rx="4" fill="#61f2d6"/><path d="M494 183H530 M494 165V201 M530 165V201" stroke="#61f2d6" stroke-width="4"/></g>
+<path stroke="#ffcb83" stroke-width="3" stroke-dasharray="6 5" d="M440 76V218"/>
+<text x="873" y="121" fill="#d5b7ff" font-weight="bold">3.3%</text><text x="548" y="191" fill="#61f2d6" font-weight="bold">1.3–1.5%</text>
+<g text-anchor="middle" fill="#b5c4e1"><text x="260" y="251">0%</text><text x="440" y="251" fill="#ffcb83">1% target</text><text x="620" y="251">2%</text><text x="800" y="251">3%</text><text x="980" y="251">4%</text></g></svg>
