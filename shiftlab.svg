@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 310" width="960" height="310" font-family="Verdana, sans-serif" fill="#f5f8ff">
+<title>Aditya Narayan — ML evaluation and quantum computing</title>
+<desc>ShiftLab replay. Accuracy with pending labels ranges from 61.41 to 81.41 percent. Final accuracy is 76.76 percent, below the 80 percent target.</desc>
+<style>@keyframes narrow{0%,20%{transform:scaleX(1)}65%,100%{transform:scaleX(0)}}.band{transform-origin:629.36px 224px;animation:narrow 5s ease-in-out 2 alternate}@media(prefers-reduced-motion:reduce){.band{animation:none}}</style>
+<rect width="960" height="310" rx="22" fill="#0b1424"/>
+<g fill="#60e6ce" font-size="16" letter-spacing="3"><text x="42" y="44">IIIT BHOPAL  /  COMPUTER SCIENCE</text></g>
+<text x="39" y="107" font-size="56" font-weight="bold">Aditya Narayan</text>
+<text x="43" y="146" font-size="23" fill="#c3d4ed">ML evaluation · Quantum computing</text>
+<path d="M650 46 C735 -45 800 230 922 47" stroke="#a494ff" stroke-width="2" fill="none"/><path d="M650 54 C735 -28 800 213 922 55" stroke="#a494ff" stroke-width="2" fill="none"/><path d="M650 62 C735 -11 800 196 922 63" stroke="#a494ff" stroke-width="2" fill="none"/><path d="M650 70 C735 6 800 179 922 71" stroke="#a494ff" stroke-width="2" fill="none"/><path d="M650 78 C735 23 800 162 922 79" stroke="#a494ff" stroke-width="2" fill="none"/><path d="M650 86 C735 40 800 145 922 87" stroke="#a494ff" stroke-width="2" fill="none"/><path d="M650 94 C735 57 800 128 922 95" stroke="#60e6ce" stroke-width="2" fill="none"/><path d="M650 102 C735 74 800 111 922 103" stroke="#60e6ce" stroke-width="2" fill="none"/><path d="M650 110 C735 91 800 94 922 111" stroke="#60e6ce" stroke-width="2" fill="none"/><path d="M650 118 C735 108 800 77 922 119" stroke="#60e6ce" stroke-width="2" fill="none"/><path d="M650 126 C735 125 800 60 922 127" stroke="#60e6ce" stroke-width="2" fill="none"/><path d="M650 134 C735 142 800 43 922 135" stroke="#60e6ce" stroke-width="2" fill="none"/>
+<path d="M42 172H918" stroke="#35465e"/>
+<text x="42" y="216" font-size="18" fill="#60e6ce">SHIFTLAB REPLAY</text><text x="42" y="252" font-size="21">1,008,259 predictions</text>
+<path d="M300 224H915" stroke="#273952" stroke-width="12"/>
+<path d="M314.685 224H724.685" stroke="#a494ff" stroke-width="12" opacity=".45"/>
+<rect class="band" x="314.685" y="218" width="410" height="12" fill="#b3aaff"/>
+<path d="M695.78 204V244" stroke="#ffbe72" stroke-width="3"/>
+<circle cx="629.36" cy="224" r="9" fill="#60e6ce" stroke="#0b1424" stroke-width="3"/>
+<g font-size="17"><text x="300" y="207" fill="#cabfff">Pending 61.41–81.41%</text><text x="710" y="207" fill="#ffbe72">80% target</text><text x="629.36" y="267" text-anchor="middle" fill="#60e6ce">Final 76.76%</text><text x="300" y="267">60%</text><text x="915" y="267" text-anchor="end">90%</text></g></svg>
