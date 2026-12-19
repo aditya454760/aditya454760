@@ -1,12 +1,12 @@
-![Aditya Narayan • Machine learning evaluation and quantum computing • ShiftLab replay of 1,008,259 predictions](./shiftlab.svg)
+![Aditya Narayan • Machine learning and quantum computing • 1,008,259 predictions in replay · 140 benchmark runs · 2 first-author manuscripts](./quantum-orbit.svg)
 
-I’m a final-year B.Tech Computer Science student at IIIT Bhopal working on **machine learning and quantum computing**. I study when a model’s reported accuracy is enough to make a decision. Two things I check are which labels are still missing and how well the competing models were tuned.
+I’m a final-year CSE student at **IIIT Bhopal**. I build **machine learning** tools that test how much we can trust a model’s score, from missing labels in a prediction batch to fair comparisons between classical and quantum classifiers.
 
 **Seeking a research internship from January 2027** · Remote or in India · [Email](mailto:aditya454760@gmail.com) · [LinkedIn](https://linkedin.com/in/aditya-narayan-910a5a292)
 
 ## Machine learning projects
 
-### [ShiftLab Monitor](https://github.com/aditya454760/shiftlab-monitor) · ML monitoring
+### 01　[ShiftLab Monitor](https://github.com/aditya454760/shiftlab-monitor) · ML monitoring
 
 **Can we certify 80% accuracy with 201,651 labels still missing?** In a replay of 1,008,259 predictions, the possible range was **61.41% to 81.41%**. The target was still undecided. Once all labels were available, accuracy was **76.76%**.
 
@@ -14,14 +14,11 @@ I built a browser app, Node.js CLI and JavaScript library to calculate those bou
 
 [Reproduce the replay](https://github.com/aditya454760/shiftlab-monitor#readme) · [Inspect the final report](https://github.com/aditya454760/shiftlab-monitor/blob/main/examples/million-resolved-report.json)
 
-### [qmlarena](https://github.com/aditya454760/qmlarena) · Quantum machine learning
+### 02　[qmlarena](https://github.com/aditya454760/qmlarena) · Quantum machine learning
 
 **140 runs** across 7 models, 4 datasets and 5 random seeds. I compared tuned classical classifiers with quantum models and reported the variation across seeds.
 
-| Mean test accuracy | Breast cancer | Hidden manifold | Linearly separable | Two moons |
-|:--|--:|--:|--:|--:|
-| Best classical | **95.0%** | **98.7%** | **100%** | 98.3% |
-| Best quantum | 92.0% | 98.3% | **100%** | **98.7%** |
+![Best classical vs quantum mean accuracy. Breast cancer 95% vs 92%, hidden manifold 98.7% vs 98.3%, linearly separable both 100%, two moons 98.3% vs 98.7%.](./model-comparison.svg)
 
 On two moons, the quantum model led by **0.4 percentage points**. That gap was smaller than the seed-to-seed standard deviation of either leading model.
 
