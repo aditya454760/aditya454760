@@ -4,24 +4,6 @@ I’m a final-year CSE student at **IIIT Bhopal**. I build **machine learning** 
 
 **Seeking a research internship from January 2027** · Remote or in India · [Email](mailto:aditya454760@gmail.com) · [LinkedIn](https://linkedin.com/in/aditya-narayan-910a5a292)
 
-## First-author research
-
-Both studies use simulations to evaluate how reliably monitors flag unusual behaviour in quantum key distribution (QKD) links.
-
-### How Much Key Do Attack Monitors Protect? A Calibrated Simulation Study of Window-Statistic Detectors for Decoy-State QKD under Drift and Adaptive Blinding
-
-**A. Narayan** and Y. Sahu · 2026 · Ready for submission
-
-I compared statistical and machine learning monitors across **66 robustness settings** at a common 1% false-alarm target. Accounting for extra variation in photon counts reduced the observed false-alarm rate from **3.3% to 1.3–1.5%**.
-
-### Physics-Grounded Multi-Metric Attack Monitoring for 100 km Entanglement-Based QKD: Fair Baselines, Operating Points and Arrival-Time Statistics
-
-**A. Narayan**, R. Mahabodhi, Y. Sahu, S. Jain and R. K. Pateriya · 2026 · Revised manuscript
-
-On **10,000 held-out windows** from a simulated 100 km link, a support vector machine achieved **80.1% balanced accuracy** at a **2.9% false-abort rate**. Gradient boosting and a compact convolutional neural network performed comparably.
-
-[Earlier version on Research Square · DOI 10.21203/rs.3.rs-10789136/v1](https://doi.org/10.21203/rs.3.rs-10789136/v1)
-
 ## Machine learning projects
 
 ### 01　[ShiftLab Monitor](https://github.com/aditya454760/shiftlab-monitor) · ML monitoring
@@ -41,6 +23,26 @@ I built a browser app, Node.js CLI and JavaScript library to calculate those bou
 On two moons, the quantum model led by **0.4 percentage points**. That gap was smaller than the seed-to-seed standard deviation of either leading model.
 
 [See all scores and deviations](https://github.com/aditya454760/qmlarena/blob/main/results/flagship/report.md) · [Explore noise experiments](https://github.com/aditya454760/qmlarena/blob/main/results/noise/report.md)
+
+## First-author research
+
+Both studies use simulations to evaluate how reliably monitors flag unusual behaviour in quantum key distribution (QKD) links.
+
+### How Much Key Do Attack Monitors Protect? A Calibrated Simulation Study of Window-Statistic Detectors for Decoy-State QKD under Drift and Adaptive Blinding
+
+**A. Narayan** and Y. Sahu · 2026 · Ready for submission
+
+I compared statistical and machine learning monitors across **66 robustness settings** at a common 1% false-alarm target. Accounting for extra variation in photon counts reduced the observed false-alarm rate from **3.3% to 1.3–1.5%**.
+
+![Simulated false-alarm rate fell from 3.3% to 1.3–1.5%, remaining above the 1% target.](./research-calibration.svg)
+
+### Physics-Grounded Multi-Metric Attack Monitoring for 100 km Entanglement-Based QKD: Fair Baselines, Operating Points and Arrival-Time Statistics
+
+**A. Narayan**, R. Mahabodhi, Y. Sahu, S. Jain and R. K. Pateriya · 2026 · Revised manuscript
+
+On **10,000 held-out windows** from a simulated 100 km link, a support vector machine achieved **80.1% balanced accuracy** at a **2.9% false-abort rate**. Gradient boosting and a compact convolutional neural network performed comparably.
+
+[Earlier version on Research Square · DOI 10.21203/rs.3.rs-10789136/v1](https://doi.org/10.21203/rs.3.rs-10789136/v1)
 
 ## Project milestones
 
