@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 310" width="960" height="310" font-family="Verdana, sans-serif" fill="#f5f8ff">
 <title>Aditya Narayan — ML evaluation and quantum computing</title>
 <desc>ShiftLab replay. Accuracy with pending labels ranges from 61.41 to 81.41 percent. Final accuracy is 76.76 percent, below the 80 percent target.</desc>
-<style>@keyframes narrow{0%,20%{transform:scaleX(1)}65%,100%{transform:scaleX(0)}}.band{transform-origin:629.36px 224px;animation:narrow 5s ease-in-out 2 alternate}@media(prefers-reduced-motion:reduce){.band{animation:none}}</style>
+<style>@keyframes narrow{0%,20%{transform:scaleX(1)}65%,100%{transform:scaleX(0)}}.band{transform-origin:643.58px 224px;animation:narrow 5s ease-in-out 2 alternate}@media(prefers-reduced-motion:reduce){.band{animation:none}}</style>
 <rect width="960" height="310" rx="22" fill="#0b1424"/>
 <g fill="#60e6ce" font-size="16" letter-spacing="3"><text x="42" y="44">IIIT BHOPAL  /  COMPUTER SCIENCE</text></g>
 <text x="39" y="107" font-size="56" font-weight="bold">Aditya Narayan</text>
@@ -12,6 +12,6 @@
 <path d="M300 224H915" stroke="#273952" stroke-width="12"/>
 <path d="M314.685 224H724.685" stroke="#a494ff" stroke-width="12" opacity=".45"/>
 <rect class="band" x="314.685" y="218" width="410" height="12" fill="#b3aaff"/>
-<path d="M695.78 204V244" stroke="#ffbe72" stroke-width="3"/>
-<circle cx="629.36" cy="224" r="9" fill="#60e6ce" stroke="#0b1424" stroke-width="3"/>
-<g font-size="17"><text x="300" y="207" fill="#cabfff">Pending 61.41–81.41%</text><text x="710" y="207" fill="#ffbe72">80% target</text><text x="629.36" y="267" text-anchor="middle" fill="#60e6ce">Final 76.76%</text><text x="300" y="267">60%</text><text x="915" y="267" text-anchor="end">90%</text></g></svg>
+<path d="M710 204V244" stroke="#ffbe72" stroke-width="3"/>
+<circle cx="643.58" cy="224" r="9" fill="#60e6ce" stroke="#0b1424" stroke-width="3"/>
+<g font-size="17"><text x="300" y="207" fill="#cabfff">Pending 61.41–81.41%</text><text x="724" y="207" fill="#ffbe72">80% target</text><text x="643.58" y="267" text-anchor="middle" fill="#60e6ce">Final 76.76%</text><text x="300" y="267">60%</text><text x="915" y="267" text-anchor="end">90%</text></g></svg>
